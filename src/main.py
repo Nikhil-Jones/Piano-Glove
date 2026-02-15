@@ -30,7 +30,7 @@ class PianoGlovePlayer:
     
     def load_sounds(self):
         """Load all sound files into memory"""
-        sounds_dir = Path("../sounds")
+        sounds_dir = Path("../assets/sounds")
         
         if not sounds_dir.exists():
             print("Error: sounds directory not found!")

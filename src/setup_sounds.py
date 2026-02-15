@@ -16,7 +16,7 @@ def create_sound_structure():
     }
     
     # Create sounds directory
-    sounds_dir = Path("../sounds")
+    sounds_dir = Path("../assets/sounds")
     sounds_dir.mkdir(exist_ok=True)
     
     # Create scale subdirectories and placeholder files

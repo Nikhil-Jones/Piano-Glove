@@ -28,37 +28,51 @@ The **Piano Glove** is an interactive wearable device that allows users to play 
 
 2.  **Install Python dependencies**:
     ```bash
-    cd python
     pip install -r requirements.txt
     ```
 
 3.  **Upload Arduino Code**:
-    *   Open `arduino/piano_glove/piano_glove.ino` in Arduino IDE.
+    *   Open `firmware/piano_glove.ino` in Arduino IDE.
     *   Select your board and COM port.
     *   Upload the sketch.
 
 4.  **Setup the Sounds**:
-    *   Navigate to the `python` directory if not already there.
+    *   Navigate to the `src` directory.
     *   Run the setup script to generate placeholder sounds (or add your own):
         ```bash
         python setup_sounds.py
         ```
-    *   *Note: Replace the generated placeholder mp3 files in `sounds/` with real piano note recordings for the best experience.*
+    *   *Note: Replace the generated placeholder mp3 files in `assets/sounds/` with real piano note recordings for the best experience.*
 
 ### Usage
 
 1.  Connect your Arduino to the computer via USB.
 2.  Run the Python script:
     ```bash
-    python python/piano_glove.py
+    python src/main.py
     ```
 3.  Enter the COM port when prompted (e.g., `COM3` on Windows).
 4.  Tap your fingers to play music! produced by the glove.
 
+## 📂 Project Structure
+
+```
+piano-glove/
+├── assets/          # Media assets
+│   └── sounds/      # MP3 files for piano notes
+├── firmware/        # Arduino sketches
+│   └── piano_glove.ino
+├── src/             # Python source code
+│   ├── main.py      # Main application script
+│   └── setup_sounds.py
+├── requirements.txt # Python dependencies
+└── README.md        # Project documentation
+```
+
 ## 👥 Contributors
 
+*   **[Nikhil Jones](https://github.com/nikhil-jones)**
 *   **[Rohan7511](https://github.com/Rohan7511)**
-*   **[Nikhil Jones](https://github.com/nikhil-jones)** (Maintainer)
 
 ## 📄 License
 
